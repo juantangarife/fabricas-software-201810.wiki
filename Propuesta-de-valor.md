@@ -1,1 +1,3 @@
-## Propuesta de valor
+Nuestra propuesta de valor es proveer a las comunidades y grupos organizados de ciclistas una red que les permita conocer otras comunidades y tener herramientas para crecer como comunidad.
+
+A través de Comrueda las comunidades pueden acceder a la experiencia de comunidades más maduras, y a la vez tienen acceso a contactos que pueden permitirles interactuar con otras comunidades a un nivel más profesional, de manera que puedan tener un mayor alcance e impacto
