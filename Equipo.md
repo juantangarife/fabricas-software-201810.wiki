@@ -1,5 +1,3 @@
-## Integrantes
-
 ### Santiago Cabrera Silva
 #### Rol
 Líder de desarrollo de activos
