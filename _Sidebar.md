@@ -4,4 +4,4 @@
 - [Metodología de desarrollo](Metodología-de-desarrollo)
 - [Calendario](Calendario)
 - [Lean Canvas](https://canvanizer.com/canvas/wfUDMaOhDADsg)
-- [Propuesta de negoico](Propuesta-de-negocio)
+- [Propuesta de valor](Propuesta-de-valor)
