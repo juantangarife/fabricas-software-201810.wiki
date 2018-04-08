@@ -1,1 +1,1 @@
-- [Equipo](Equipo.md)
+- [Equipo](Equipo)
