@@ -1,1 +1,7 @@
+- [Inicio](Home)
 - [Equipo](Equipo)
+- [Familia de productos](Familia-de-productos)
+- [Metodología de desarrollo](Metodologia-de-desarrollo)
+- [Calendario](Calendario)
+- [Lean Canvas](Lean-Canvas)
+- [Propuesta de negoico](Propuesta-de-negocio)
