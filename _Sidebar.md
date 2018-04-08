@@ -1,1 +1,1 @@
-- Sidebar
+- [Equipo](Equipo.md)
