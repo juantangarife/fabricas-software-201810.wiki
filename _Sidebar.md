@@ -3,5 +3,5 @@
 - [Familia de productos](Familia-de-productos)
 - [Metodología de desarrollo](Metodología-de-desarrollo)
 - [Calendario](Calendario)
-- [Lean Canvas](Lean-Canvas)
+- [Lean Canvas](https://canvanizer.com/canvas/wfUDMaOhDADsg)
 - [Propuesta de negoico](Propuesta-de-negocio)
