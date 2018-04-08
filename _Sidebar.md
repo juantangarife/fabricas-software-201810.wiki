@@ -1,7 +1,13 @@
-- [Inicio](Home)
-- [Equipo](Equipo)
-- [Familia de productos](Familia-de-productos)
-- [Metodología de desarrollo](Metodología-de-desarrollo)
-- [Calendario](Calendario)
-- [Lean Canvas](https://canvanizer.com/canvas/wfUDMaOhDADsg)
-- [Propuesta de valor](Propuesta-de-valor)
+[Inicio](Home)
+
+[Equipo](Equipo)
+
+[Propuesta de valor](Propuesta-de-valor)
+
+[Lean Canvas](https://canvanizer.com/canvas/wfUDMaOhDADsg)
+
+[Familia de productos](Familia-de-productos)
+
+[Metodología de desarrollo](Metodología-de-desarrollo)
+
+[Calendario](Calendario)
