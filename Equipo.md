@@ -68,4 +68,4 @@ Sus responsabilidades son:
 - Identificar problemas con la reutilización de los artefactos
 
 #### Biografía
-Ingeniero de Sistemas y Computación de la Universidad de los Andes
+Ingeniero de Sistemas y Computación de la Universidad de los Andes y actualmente Líder de desarrollo en Náutica Digital (2 años). Desarrollador de backend en frameworks como Django y NodeJS
