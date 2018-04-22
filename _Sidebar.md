@@ -8,7 +8,10 @@
 
 [Familia de productos](Familia-de-productos)
 
-[Requerimimentos funcionales](Requerimientos-funcionales)
+**Casos de uso**
+- [Administrador](Casos-de-Uso-Administrador)
+- [Miembro](Casos-de-Uso-Miembro)
+- [Tiendas Especializadas](Casos-de-Uso-Tiendas-especializadas)
 
 [Metodología de desarrollo](Metodología-de-desarrollo)
 
