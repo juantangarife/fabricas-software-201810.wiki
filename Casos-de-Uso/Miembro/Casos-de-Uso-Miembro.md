@@ -1,3 +1,423 @@
 Se identificaron los siguientes casos de uso para los miembros de las comunidades de Comrueda
 
 ![Casos de uso del administrador](imagenes/CasosDeUsoMiembro.png)
+
+### Buscar miembro
+
+<table>
+    <tr>
+        <td><b>Nombre</b></td>
+        <td>Buscar miembro</td>
+    </tr>
+    <tr>
+        <td><b>Autor</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Fecha</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Descripción</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Actores</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Precondiciones</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo normal</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo alternativo</b></p>
+        </td>
+    </tr>
+</table>
+
+### Listar Miembros
+
+<table>
+    <tr>
+        <td><b>Nombre</b></td>
+        <td>Listar miembros</td>
+    </tr>
+    <tr>
+        <td><b>Autor</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Fecha</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Descripción</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Actores</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Precondiciones</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo normal</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo alternativo</b></p>
+        </td>
+    </tr>
+</table>
+
+### Ver anuncios
+
+<table>
+    <tr>
+        <td><b>Nombre</b></td>
+        <td>Ver anuncios</td>
+    </tr>
+    <tr>
+        <td><b>Autor</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Fecha</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Descripción</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Actores</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Precondiciones</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo normal</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo alternativo</b></p>
+        </td>
+    </tr>
+</table>
+
+### Publicar anuncio
+
+<table>
+    <tr>
+        <td><b>Nombre</b></td>
+        <td>Publicar anuncio</td>
+    </tr>
+    <tr>
+        <td><b>Autor</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Fecha</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Descripción</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Actores</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Precondiciones</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo normal</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo alternativo</b></p>
+        </td>
+    </tr>
+</table>
+
+### Comprar producto (opcional)
+
+<table>
+    <tr>
+        <td><b>Nombre</b></td>
+        <td>Comprar producto</td>
+    </tr>
+    <tr>
+        <td><b>Autor</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Fecha</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Descripción</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Actores</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Precondiciones</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo normal</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo alternativo</b></p>
+        </td>
+    </tr>
+</table>
+
+### Listar productos (opcional)
+
+<table>
+    <tr>
+        <td><b>Nombre</b></td>
+        <td>Listar productos</td>
+    </tr>
+    <tr>
+        <td><b>Autor</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Fecha</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Descripción</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Actores</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Precondiciones</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo normal</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo alternativo</b></p>
+        </td>
+    </tr>
+</table>
+
+### Agregar producto (opcional)
+
+<table>
+    <tr>
+        <td><b>Nombre</b></td>
+        <td>Agregar producto</td>
+    </tr>
+    <tr>
+        <td><b>Autor</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Fecha</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Descripción</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Actores</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Precondiciones</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo normal</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo alternativo</b></p>
+        </td>
+    </tr>
+</table>
+
+### Ver próximo foros (opcional)
+
+<table>
+    <tr>
+        <td><b>Nombre</b></td>
+        <td>Ver próximos foros</td>
+    </tr>
+    <tr>
+        <td><b>Autor</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Fecha</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Descripción</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Actores</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Precondiciones</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo normal</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo alternativo</b></p>
+        </td>
+    </tr>
+</table>
+
+### Ver próximos encuentros
+
+<table>
+    <tr>
+        <td><b>Nombre</b></td>
+        <td>Ver próximos encuentros</td>
+    </tr>
+    <tr>
+        <td><b>Autor</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Fecha</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Descripción</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Actores</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Precondiciones</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo normal</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo alternativo</b></p>
+        </td>
+    </tr>
+</table>
+
+### Ver próximas salidas
+
+<table>
+    <tr>
+        <td><b>Nombre</b></td>
+        <td>Ver próximas salidas</td>
+    </tr>
+    <tr>
+        <td><b>Autor</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Fecha</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Descripción</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Actores</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Precondiciones</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo normal</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo alternativo</b></p>
+        </td>
+    </tr>
+</table>
