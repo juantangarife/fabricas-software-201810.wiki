@@ -380,12 +380,54 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     </tr>
 </table>
 
-### Ver próximas salidas
+### Ver próximas salidas (opcional)
 
 <table>
     <tr>
         <td><b>Nombre</b></td>
         <td>Ver próximas salidas</td>
+    </tr>
+    <tr>
+        <td><b>Autor</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Fecha</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Descripción</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Actores</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Precondiciones</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo normal</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo alternativo</b></p>
+        </td>
+    </tr>
+</table>
+
+### Ver próximas lugares de interés (opcional)
+
+<table>
+    <tr>
+        <td><b>Nombre</b></td>
+        <td>Ver lugares de interés</td>
     </tr>
     <tr>
         <td><b>Autor</b></td>
