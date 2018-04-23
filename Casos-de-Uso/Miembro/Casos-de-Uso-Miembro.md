@@ -11,26 +11,29 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     </tr>
     <tr>
         <td><b>Autor</b></td>
-        <td></td>
+        <td>Santiago Cabrera</td>
     </tr>
     <tr>
         <td><b>Fecha</b></td>
-        <td></td>
+        <td>23/04/2018</td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
         </td>
+        <td>El sistema se debe comportar según el flujo especificado a continuación.</td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
         </td>
+        <td>Miembro</td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Precondiciones</b></p>
         </td>
+        <td>La comunidad se encuentra establecida y el usuario ya se autenticó en el sistema.</td>
     </tr>
     <tr>
         <td colspan="2">
