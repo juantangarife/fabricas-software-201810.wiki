@@ -46,31 +46,336 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
 
 ### Eliminar miembro
 
-
+<table>
+    <tr>
+        <td><b>Nombre</b></td>
+        <td>Eliminar miembro</td>
+    </tr>
+    <tr>
+        <td><b>Autor</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Fecha</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Descripción</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Actores</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Precondiciones</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo normal</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo alternativo</b></p>
+        </td>
+    </tr>
+</table>
 
 ### Buscar miembro
 
-
+<table>
+    <tr>
+        <td><b>Nombre</b></td>
+        <td>Buscar miembro</td>
+    </tr>
+    <tr>
+        <td><b>Autor</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Fecha</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Descripción</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Actores</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Precondiciones</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo normal</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo alternativo</b></p>
+        </td>
+    </tr>
+</table>
 
 ### Listar miembros
 
-
+<table>
+    <tr>
+        <td><b>Nombre</b></td>
+        <td>Listar miembros</td>
+    </tr>
+    <tr>
+        <td><b>Autor</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Fecha</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Descripción</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Actores</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Precondiciones</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo normal</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo alternativo</b></p>
+        </td>
+    </tr>
+</table>
 
 ### Actualizar perfil de la comunidad
 
+<table>
+    <tr>
+        <td><b>Nombre</b></td>
+        <td>Actualizar perfil de la comunidad</td>
+    </tr>
+    <tr>
+        <td><b>Autor</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Fecha</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Descripción</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Actores</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Precondiciones</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo normal</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo alternativo</b></p>
+        </td>
+    </tr>
+</table>
 
+### Crear salida (opcional)
 
-### <<optional>> Crear salida
+<table>
+    <tr>
+        <td><b>Nombre</b></td>
+        <td>Crear salida</td>
+    </tr>
+    <tr>
+        <td><b>Autor</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Fecha</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Descripción</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Actores</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Precondiciones</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo normal</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo alternativo</b></p>
+        </td>
+    </tr>
+</table>
 
+### Crear foro (opcional)
 
-
-### <<optional>> Crear foro
-
-
+<table>
+    <tr>
+        <td><b>Nombre</b></td>
+        <td>Crear foro</td>
+    </tr>
+    <tr>
+        <td><b>Autor</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Fecha</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Descripción</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Actores</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Precondiciones</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo normal</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo alternativo</b></p>
+        </td>
+    </tr>
+</table>
 
 ### Crear encuentro
 
+<table>
+    <tr>
+        <td><b>Nombre</b></td>
+        <td>Crear encuentro</td>
+    </tr>
+    <tr>
+        <td><b>Autor</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Fecha</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Descripción</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Actores</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Precondiciones</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo normal</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo alternativo</b></p>
+        </td>
+    </tr>
+</table>
 
+### Agregar lugar de interés (opcional)
 
-### Agregar lugar de interés
-
+<table>
+    <tr>
+        <td><b>Nombre</b></td>
+        <td>Agregar lugar de interés</td>
+    </tr>
+    <tr>
+        <td><b>Autor</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Fecha</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Descripción</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Actores</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Precondiciones</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo normal</b></p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+            <p><b>Flujo alternativo</b></p>
+        </td>
+    </tr>
+</table>
