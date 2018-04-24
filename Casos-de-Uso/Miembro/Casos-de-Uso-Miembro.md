@@ -21,13 +21,13 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
         <td colspan="2">
             <p><b>Descripción</b></p>
         </td>
-        <td>El sistema se debe comportar según el flujo especificado a continuación.</td>
+        <td>El sistema debe permitir buscar sobre la lista de miembros de la comunidad.</td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
         </td>
-        <td>Miembro</td>
+        <td>Miembros de una comunidad</td>
     </tr>
     <tr>
         <td colspan="2">
@@ -66,30 +66,49 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     </tr>
     <tr>
         <td><b>Autor</b></td>
-        <td></td>
+        <td>Santiago Cabrera</td>
     </tr>
     <tr>
         <td><b>Fecha</b></td>
-        <td></td>
+        <td>23/04/2018</td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
+        </td>
+        <td>
+            Un miembro deberá poder ver en forma de lista otros miembros de la comunidad.
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
         </td>
+        <td>
+            Miembros de una comunidad
+        </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Precondiciones</b></p>
         </td>
+        <td>
+            La comunidad está establecida y el miembro de la comunidad se encuentra autenticado.
+        </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
+        </td>
+        <td>
+            <tr>
+                <td>
+                    * El usuario ingresa a la sección de miembros de la comunidad o a el botón de búsqueda de miembros
+                </td>
+                <td>
+                    * El listado de los usuarios de la comunidad se muestra, en caso de seleccionar un usuario, se muestra la información del mismo.
+                </td>
+            </tr>
         </td>
     </tr>
     <tr>
@@ -108,25 +127,32 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     </tr>
     <tr>
         <td><b>Autor</b></td>
-        <td></td>
+        <td>Santiago Cabrera</td>
     </tr>
     <tr>
         <td><b>Fecha</b></td>
-        <td></td>
+        <td>23/04/2018</td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
+        </td>
+        <td>
+            El sistema visualizar los anuncios de la comunidad
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
         </td>
+        <td>Miembros de una comunidad</td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Precondiciones</b></p>
+        </td>
+        <td>
+            La comunidad se encuentra establecida y el usuario se encuentra autenticado
         </td>
     </tr>
     <tr>
