@@ -20,26 +20,24 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
+            <p>El sistema debe permitir buscar sobre la lista de miembros de la comunidad.</p>
         </td>
-        <td>El sistema debe permitir buscar sobre la lista de miembros de la comunidad.</td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
+            <p>Miembros de una comunidad</p>
         </td>
-        <td>Miembros de una comunidad</td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Precondiciones</b></p>
+            <p>La comunidad se encuentra establecida y el usuario ya se autenticó en el sistema.</p>
         </td>
-        <td>La comunidad se encuentra establecida y el usuario ya se autenticó en el sistema.</td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
-        </td>
-        <td>
             <p>* El usuario entra en un campo de búsqueda un texto relacionado con el nombre de el/los usuarios que busca.</p><p>* Se realiza el caso de estudio de listar miembros mostrando solo los miembros que se ajustan al query dado por el usuario.</p>
         </td>
     </tr>
@@ -68,40 +66,28 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
-        </td>
-        <td>
-            Un miembro deberá poder ver en forma de lista otros miembros de la comunidad.
+            <p>Un miembro deberá poder ver en forma de lista otros miembros de la comunidad.</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
-        </td>
-        <td>
-            Miembros de una comunidad
+            <p>Miembros de una comunidad</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Precondiciones</b></p>
-        </td>
-        <td>
-            La comunidad está establecida y el miembro de la comunidad se encuentra autenticado.
+            <p>La comunidad está establecida y el miembro de la comunidad se encuentra autenticado.</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
-        </td>
-        <td>
-            <tr>
-                <td>
-                    * El usuario ingresa a la sección de miembros de la comunidad o a el botón de búsqueda de miembros
-                </td>
-                <td>
-                    * El listado de los usuarios de la comunidad se muestra, en caso de seleccionar un usuario, se muestra la información del mismo.
-                </td>
-            </tr>
+            <ul>
+                <li>El usuario ingresa a la sección de miembros de la comunidad o a el botón de búsqueda de miembros</li>
+                <li>El listado de los usuarios de la comunidad se muestra, en caso de seleccionar un usuario, se muestra la información del mismo</li>
+            </ul>
         </td>
     </tr>
     <tr>
@@ -129,23 +115,21 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
+            <p>El sistema visualizar los anuncios de la comunidad</p>
         </td>
         <td>
-            El sistema visualizar los anuncios de la comunidad
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
+            <p>Miembros de una comunidad</p>
         </td>
-        <td>Miembros de una comunidad</td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Precondiciones</b></p>
-        </td>
-        <td>
-            La comunidad se encuentra establecida y el usuario se encuentra autenticado
+            <p>La comunidad se encuentra establecida y el usuario se encuentra autenticado</p>
         </td>
     </tr>
     <tr>
