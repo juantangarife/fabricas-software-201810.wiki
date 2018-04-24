@@ -507,7 +507,21 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
             <ul>
                 <li>El administrador ingresa el nuevo lugar de interés en la sección de "Lugares de interés"</li>
                 <li>El administrador da click en el botón de "Agregar lugar de interés"</li>
-                <li>La página se recarga y en la sección de Lugares de interés aparece el lugar de interés agregado</li>
+                <li>
+                    Se muestra una pantalla con los datos que se deben ingresar para crear el lugar de interés en el evento:
+                    <ul>
+                        <li>Nombre</li>
+                        <li>Dirección</li>
+                        <li>Tipo</li>
+                    </ul>
+                </li>
+                <li>
+                    Si validan los datos ingresados
+                    <ul>
+                        <li>Si hay algún problema con la validación de los datos ingresados se le informa al adminsitrador y se le notifica que el lugar de interés no fue creado</li>
+                        <li>De lo contrario se le notifica al administrador que el lugar de interés se creó exitosamente</li>
+                    </ul>
+                </li>
             </ul>
         </td>
     </tr>
