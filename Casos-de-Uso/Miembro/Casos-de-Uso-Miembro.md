@@ -194,7 +194,10 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
         <td colspan="2">
             <p><b>Flujo normal</b></p>
             <ul>
-                <li></li>
+                <li>El usuario hace click en campo de texto de publicar anuncio,</li>
+                <li>El usuario escribe anuncio en el campo de texto,</li>
+                <li>El usuario hace click en botón de publicar anuncio,</li>
+                <li>El anuncio deberá aparece en el listado de anuncios de la comunidad.</li>
             </ul>
         </td>
     </tr>
@@ -214,15 +217,16 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     </tr>
     <tr>
         <td><b>Autor</b></td>
-        <td></td>
+        <td>Santiago Cabrera</td>
     </tr>
     <tr>
         <td><b>Fecha</b></td>
-        <td></td>
+        <td>24/04/2018</td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
+            
         </td>
     </tr>
     <tr>
