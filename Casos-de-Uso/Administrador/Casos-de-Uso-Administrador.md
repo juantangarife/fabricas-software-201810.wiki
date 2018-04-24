@@ -307,6 +307,24 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
+            <ul>
+                <li>El administrador da click en el botón "Crear salida"</li>
+                <li>
+                    Se muestra una pantalla con los datos que se deben ingresar para crear la salida 
+                    <ul>
+                        <li>Nombre</li>
+                        <li>Descripción</li>
+                        <li>Fecha</li>                   
+                    </ul>
+                </li>
+                <li>
+                    El sistema valida que se hayan ingresado los datos correctamente
+                    <ul>
+                        <li>Si es así, el sistema notifica que la salida se creó exitosamente</li>
+                        <li>De lo contrario, el sistema notifica que se produjo un error con los datos ingresados y que la salida no fue creada</li>
+                    </ul>
+                </li>
+            </ul>
         </td>
     </tr>
     <tr>
@@ -352,6 +370,24 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
+            <ul>
+                <li>El administrador da click en el botón "Crear foro"</li>
+                <li>
+                    Se muestra una pantalla con los datos que se deben ingresar para crear el foro 
+                    <ul>
+                        <li>Nombre</li>
+                        <li>Descripción</li>
+                        <li>Fecha</li>                   
+                    </ul>
+                </li>
+                <li>
+                    El sistema valida que se hayan ingresado los datos correctamente
+                    <ul>
+                        <li>Si es así, el sistema notifica que el foro se creó exitosamente</li>
+                        <li>De lo contrario, el sistema notifica que se produjo un error con los datos ingresados y que el foro no fue creado</li>
+                    </ul>
+                </li>
+            </ul>
         </td>
     </tr>
     <tr>
@@ -397,6 +433,24 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
+            <ul>
+                <li>El administrador da click en el botón "Crear encuentro"</li>
+                <li>
+                    Se muestra una pantalla con los datos que se deben ingresar para crear la salida 
+                    <ul>
+                        <li>Nombre</li>
+                        <li>Descripción</li>
+                        <li>Fecha</li>                   
+                    </ul>
+                </li>
+                <li>
+                    El sistema valida que se hayan ingresado los datos correctamente
+                    <ul>
+                        <li>Si es así, el sistema notifica que el encuentro se creó exitosamente</li>
+                        <li>De lo contrario, el sistema notifica que se produjo un error con los datos ingresados y que el encuentro no fue creado</li>
+                    </ul>
+                </li>
+            </ul>
         </td>
     </tr>
     <tr>
