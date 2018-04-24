@@ -85,15 +85,16 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     <tr>
         <td colspan="2">
             <p><b>Precondiciones</b></p>
-            <p>La comunidad está establecida y el miembro de la comunidad se encuentra autenticado.</p>
+            <p>La comunidad está establecida,</p> 
+            <p>El usuario se encuentra autenticado en el sistema.</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
             <ul>
-                <li>El usuario ingresa a la sección de miembros de la comunidad o a el botón de búsqueda de miembros</li>
-                <li>El listado de los usuarios de la comunidad se muestra, en caso de seleccionar un usuario, se muestra la información del mismo</li>
+                <li>El usuario hace click en el botón/sección de miembros,</li>
+                <li>El sistema debe mostrar un listado con todos los miembros de la comunidad,</li>
             </ul>
         </td>
     </tr>
@@ -122,7 +123,7 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
-            <p>El sistema visualizar los anuncios de la comunidad</p>
+            <p>El sistema debe permitir visualizar los anuncios de la comunidad</p>
         </td>
     </tr>
     <tr>
@@ -134,12 +135,17 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     <tr>
         <td colspan="2">
             <p><b>Precondiciones</b></p>
-            <p>La comunidad se encuentra establecida y el usuario se encuentra autenticado</p>
+            <p>La comunidad se encuentra establecida,</p>
+            <p>El usuario se encuentra autenticado en el sistema.</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
+            <ul>
+                <li>El usuario entra a la página principal,</li>
+                <li>El sistema debe permitir visualizar en forma de listado todos los anuncios de la comunidad.</li>
+            </ul>
         </td>
     </tr>
     <tr>
@@ -158,30 +164,38 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     </tr>
     <tr>
         <td><b>Autor</b></td>
-        <td></td>
+        <td>Santiago Cabrera</td>
     </tr>
     <tr>
         <td><b>Fecha</b></td>
-        <td></td>
+        <td>24/04/2018</td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
+            <p>El sistema debe permitir a un usuario publicar un anuncio en la comunidad.</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
+            <p>Miembros de una comunidad</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Precondiciones</b></p>
+            <p>La comunidad se encuentra establecida,</p>
+            <p>El usuario se encuentra autenticado,</p>
+            <p>El usuario acabó de realizar el flujo de ver anuncios.</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
+            <ul>
+                <li></li>
+            </ul>
         </td>
     </tr>
     <tr>
