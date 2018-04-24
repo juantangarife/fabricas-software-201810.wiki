@@ -105,6 +105,10 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
+            <ul>
+                <li>El administrador da click en el botón de "Eliminar" en la pantalla del perfil del miembro de la comunidad</li>
+                <li>El sistema notifica que el miembro fue eliminado satisfactoriamente</li>
+            </ul>
         </td>
     </tr>
     <tr>
@@ -150,6 +154,15 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
+            <ul>
+                <li>El administrador da clck en la opción de "Ver miembros de la comunidad"</li>
+                <li>Se muestra una pantalla donde se listan los miembros de la comunidad en orden alfabético y hay una barra de búsqueda</li>
+                <li>
+                <li>El administrador ingresa el correo electrónico o el nombre del miembro que desea buscar</li>
+                <li>El sistema filtra la lista con el parámetro de búsqueda, mostrando solo los miembros que coinciden</li>
+                <li>Si no la búsqueda no arroja ningún resultado, el sistema le notifica al administrador</li>
+                <li>Al encontrar al miembro buscado, el administrador puede ver el perfil del miembro de la comunindad</li>
+            </ul>
         </td>
     </tr>
     <tr>
@@ -195,6 +208,10 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
+            <ul>
+                <li>El administrador da clck en la opción de "Ver miembros de la comunidad"</li>
+                <li>Se muestra una pantalla donde se listan los miembros de la comunidad en orden alfabético y hay una barra de búsqueda</li>
+            </ul>
         </td>
     </tr>
     <tr>
