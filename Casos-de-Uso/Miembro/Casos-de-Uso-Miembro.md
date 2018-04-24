@@ -120,8 +120,6 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
             <p><b>Descripción</b></p>
             <p>El sistema visualizar los anuncios de la comunidad</p>
         </td>
-        <td>
-        </td>
     </tr>
     <tr>
         <td colspan="2">
