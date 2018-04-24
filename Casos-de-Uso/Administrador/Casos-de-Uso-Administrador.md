@@ -20,11 +20,13 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
+            <p>El administradaor de la plataforma desea agregar nuevos miembros a su comunidad de ciclistas</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
+            <p>Administrador de la comunidad</p>
         </td>
     </tr>
     <tr>
@@ -62,11 +64,13 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
+            <p>El administrador de la plataforma desea eliminar miembros cuando estos ya no deseen pertenecer a la comunidad</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
+            <p>Administrador de la comunidad</p>
         </td>
     </tr>
     <tr>
@@ -104,11 +108,13 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
+            <p>El administrador desea buscar miembros de su comunidad por nombre y/o correo electrónico, y ver la información de su perfil</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
+            <p>Administrador de la comunidad</p>
         </td>
     </tr>
     <tr>
@@ -146,11 +152,13 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
+            <p>El administrador desea ver la lista de los miembros de su comunidad</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
+            <p>Administrador de la comunidad</p>
         </td>
     </tr>
     <tr>
@@ -188,11 +196,13 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
+            <p>El administrador desea actualizar el nombre y/o imagen de la comunidad, en caso de que estos lleguen a cambiar</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
+            <p>Administrador de la comunidad</p>
         </td>
     </tr>
     <tr>
@@ -230,11 +240,13 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
+            <p>El administrador debe poder crear eventos tipo salida en su comunidad, para que los miembros puedan ir a lugares nuevos en bicicleta, mejorar su estado físico y conocer a los demás miembros de la comunidad</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
+            <p>Administrador de la comunidad</p>
         </td>
     </tr>
     <tr>
@@ -272,11 +284,13 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
+            <p>El adminsitrador desea crear foros en la comunidad de temas te interés para los miembros de la comunidad, para que estos puedan interactuar y se generen debates que aumenten los conocimientos de todos y se fortalezca la unión de la comunidad</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
+            <p>Administrador de la comunidad</p>
         </td>
     </tr>
     <tr>
@@ -314,11 +328,13 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
+            <p>El adminsitrador desea crear encuentros de la comunidad, para que los miembros puedan relacionarse entre ellos y conocer nuevas personas que compartan sus intereses</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
+            <p>Administrador de la comunidad</p>
         </td>
     </tr>
     <tr>
@@ -356,11 +372,13 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
+            <p>Luego de haber creado un evento, el administrador debe poder asociarle lugares de interés relacionados, para que los miembros de la comunidad puedan tener una experiencia más enriquecedora del evento</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
+            <p>Administrador de la comunidad</p>
         </td>
     </tr>
     <tr>
