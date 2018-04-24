@@ -78,7 +78,7 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
         <td colspan="2">
             <p><b>Precondiciones</b></p>
             <ul>
-                <li>El adminsitrador esta logueado en la plataforma<li>
+                <li>El adminsitrador esta logueado en la plataforma</li>
                 <li>El administrador esta en la pantalla del perfil del miembro que desea eliminar</li>
             </ul>
         </td>
