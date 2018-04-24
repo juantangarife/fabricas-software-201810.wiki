@@ -256,6 +256,12 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
+            <ul>
+                <li>El administrador da click en el botón de "Actualizar perfil de la comunidad"</li>
+                <li>Se muestra una pantalla con el nombre y la imagen actual de la comunida</li>
+                <li>El administrador ingresa el nuevo nombre y/o la nueva imagen de la comunidad</li>
+                <li>El sistema notifica que los cambios se guardaron exitosamente</li>
+            </ul>
         </td>
     </tr>
     <tr>
@@ -439,6 +445,11 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
+            <ul>
+                <li>El administrador ingresa el nuevo lugar de interés en la sección de "Lugares de interés"</li>
+                <li>El administrador da click en el botón de "Agregar lugar de interés"</li>
+                <li>La página se recarga y en la sección de Lugares de interés aparece el lugar de interés agregado</li>
+            </ul>
         </td>
     </tr>
     <tr>
