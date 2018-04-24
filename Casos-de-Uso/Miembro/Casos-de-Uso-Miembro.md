@@ -38,7 +38,10 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
-            <p>* El usuario entra en un campo de búsqueda un texto relacionado con el nombre de el/los usuarios que busca.</p><p>* Se realiza el caso de estudio de listar miembros mostrando solo los miembros que se ajustan al query dado por el usuario.</p>
+            <ul>
+                <li>El usuario entra en un campo de búsqueda un texto relacionado con el nombre de el/los usuarios que busca.</li>
+                <li>Se realiza el caso de estudio de listar miembros mostrando solo los miembros que se ajustan al query dado por el usuario.</li>
+            </ul>
         </td>
     </tr>
     <tr>
