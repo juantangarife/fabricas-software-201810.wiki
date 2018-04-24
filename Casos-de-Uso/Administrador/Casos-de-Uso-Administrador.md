@@ -314,7 +314,10 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
                     <ul>
                         <li>Nombre</li>
                         <li>Descripción</li>
-                        <li>Fecha</li>                   
+                        <li>Fecha</li>
+                        <li>Punto de encuentro</li>
+                        <li>Destino</li>
+                        <li>Fecha de finalización</li>                   
                     </ul>
                 </li>
                 <li>
@@ -377,7 +380,8 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
                     <ul>
                         <li>Nombre</li>
                         <li>Descripción</li>
-                        <li>Fecha</li>                   
+                        <li>Fecha</li>
+                        <li>Tema del foro</li>
                     </ul>
                 </li>
                 <li>
@@ -440,7 +444,8 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
                     <ul>
                         <li>Nombre</li>
                         <li>Descripción</li>
-                        <li>Fecha</li>                   
+                        <li>Fecha</li>    
+                        <li>Dirección</li>               
                     </ul>
                 </li>
                 <li>
