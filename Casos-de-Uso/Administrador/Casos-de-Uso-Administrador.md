@@ -32,12 +32,31 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     <tr>
         <td colspan="2">
             <p><b>Precondiciones</b></p>
-            <p>El adminsitrador esta logueado en la plataforma</p>
+            <p>El administrador esta logueado en la plataforma</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
+            <ul>
+                <li>El administrador da click en el botón "Agregar miembro" de la interfaz de administración de la comunidad</li>
+                <li>
+                    Se muestra el formulario con los datos que debe ingresar el administrador para crear al nuevo miembro:
+                    <ul>
+                        <li>Correo electrónico</li>
+                        <li>Nombre</li>
+                        <li>Contraseña temporal</li>
+                        <li>Fecha de nacimiento</li>
+                    </ul>
+                </li>
+                <li>El administrador ingresa la información solicitada</li>
+                <li>El sistema valida que no exista un miembro con el mismo correo electrónico y que haya ingresado toda la información de creación:
+                    <ul>
+                        <li>Si no es así, el sistema le avisa al usuario que no se agregó el nuevo miembro porque el correo electrónico ingresado ya existe o porque faltan datos por ingresar</li>
+                        <li>De lo contrario, el sistema le notifica al administrador que el nuevo miembro fue creado satisfactoriamente</li>
+                    </ul>
+                </li>
+            </ul>
         </td>
     </tr>
     <tr>
