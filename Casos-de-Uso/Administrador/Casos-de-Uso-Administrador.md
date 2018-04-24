@@ -11,11 +11,11 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     </tr>
     <tr>
         <td><b>Autor</b></td>
-        <td></td>
+        <td>Camilo Tangarife</td>
     </tr>
     <tr>
         <td><b>Fecha</b></td>
-        <td></td>
+        <td>23/04/2018</td>
     </tr>
     <tr>
         <td colspan="2">
@@ -53,11 +53,11 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     </tr>
     <tr>
         <td><b>Autor</b></td>
-        <td></td>
+        <td>Camilo Tangarife</td>
     </tr>
     <tr>
         <td><b>Fecha</b></td>
-        <td></td>
+        <td>23/04/2018</td>
     </tr>
     <tr>
         <td colspan="2">
@@ -95,11 +95,11 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     </tr>
     <tr>
         <td><b>Autor</b></td>
-        <td></td>
+        <td>Camilo Tangarife</td>
     </tr>
     <tr>
         <td><b>Fecha</b></td>
-        <td></td>
+        <td>23/04/2018</td>
     </tr>
     <tr>
         <td colspan="2">
@@ -137,11 +137,11 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     </tr>
     <tr>
         <td><b>Autor</b></td>
-        <td></td>
+        <td>Camilo Tangarife</td>
     </tr>
     <tr>
         <td><b>Fecha</b></td>
-        <td></td>
+        <td>23/04/2018</td>
     </tr>
     <tr>
         <td colspan="2">
@@ -179,11 +179,11 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     </tr>
     <tr>
         <td><b>Autor</b></td>
-        <td></td>
+        <td>Camilo Tangarife</td>
     </tr>
     <tr>
         <td><b>Fecha</b></td>
-        <td></td>
+        <td>23/04/2018</td>
     </tr>
     <tr>
         <td colspan="2">
@@ -221,11 +221,11 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     </tr>
     <tr>
         <td><b>Autor</b></td>
-        <td></td>
+        <td>Camilo Tangarife</td>
     </tr>
     <tr>
         <td><b>Fecha</b></td>
-        <td></td>
+        <td>23/04/2018</td>
     </tr>
     <tr>
         <td colspan="2">
@@ -263,11 +263,11 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     </tr>
     <tr>
         <td><b>Autor</b></td>
-        <td></td>
+        <td>Camilo Tangarife</td>
     </tr>
     <tr>
         <td><b>Fecha</b></td>
-        <td></td>
+        <td>23/04/2018</td>
     </tr>
     <tr>
         <td colspan="2">
@@ -305,11 +305,11 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     </tr>
     <tr>
         <td><b>Autor</b></td>
-        <td></td>
+        <td>Camilo Tangarife</td>
     </tr>
     <tr>
         <td><b>Fecha</b></td>
-        <td></td>
+        <td>23/04/2018</td>
     </tr>
     <tr>
         <td colspan="2">
@@ -347,11 +347,11 @@ Se identificaron los siguientes casos de uso para el usuario administrador de Co
     </tr>
     <tr>
         <td><b>Autor</b></td>
-        <td></td>
+        <td>Camilo Tangarife</td>
     </tr>
     <tr>
         <td><b>Fecha</b></td>
-        <td></td>
+        <td>23/04/2018</td>
     </tr>
     <tr>
         <td colspan="2">
