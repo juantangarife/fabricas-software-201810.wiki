@@ -385,30 +385,39 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     </tr>
     <tr>
         <td><b>Autor</b></td>
-        <td></td>
+        <td>Santiago Cabrera</td>
     </tr>
     <tr>
         <td><b>Fecha</b></td>
-        <td></td>
+        <td>24/04/2018</td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
+            <p>El sistema debe permitir ver los próximos foros que se realizarán</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
+            <p>Miembros de una comunidad</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Precondiciones</b></p>
+            <p>La comunidad debe estar establecida,</p>
+            <p>El usuario se encuentra autenticado en el sistema.</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
+            <ul>
+                <li>El usuario hace click en el botón/sección de eventos,</li>
+                <li>El usuario hace click en el botón/sección de foros,</li>
+                <li>El sistema debe mostrar en orden cronológico los foros siguientes a ocurrir.</li>
+            </ul>
         </td>
     </tr>
     <tr>
@@ -427,30 +436,39 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     </tr>
     <tr>
         <td><b>Autor</b></td>
-        <td></td>
+        <td>Santiago Cabrera</td>
     </tr>
     <tr>
         <td><b>Fecha</b></td>
-        <td></td>
+        <td>24/04/2018</td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
+            <p>El sistema debe permitir ver los próximos encuentros que se realizarán</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
+            <p>Miembros de una comunidad</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Precondiciones</b></p>
+            <p>La comunidad debe estar establecida,</p>
+            <p>El usuario se encuentra autenticado en el sistema.</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
+            <ul>
+                <li>El usuario hace click en el botón/sección de eventos,</li>
+                <li>El usuario hace click en el botón/sección de encuentros,</li>
+                <li>El sistema debe mostrar en orden cronológico los encuentros siguientes a ocurrir.</li>
+            </ul>
         </td>
     </tr>
     <tr>
@@ -469,30 +487,39 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     </tr>
     <tr>
         <td><b>Autor</b></td>
-        <td></td>
+        <td>Santiago Cabrera</td>
     </tr>
     <tr>
         <td><b>Fecha</b></td>
-        <td></td>
+        <td>24/04/2018</td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
+            <p>El sistema debe permitir ver las próximas salidas que se realizarán</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
+            <p>Miembros de una comunidad</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Precondiciones</b></p>
+            <p>La comunidad debe estar establecida,</p>
+            <p>El usuario se encuentra autenticado en el sistema.</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
+            <ul>
+                <li>El usuario hace click en el botón/sección de eventos,</li>
+                <li>El usuario hace click en el botón/sección de salidas,</li>
+                <li>El sistema debe mostrar en orden cronológico las salidas siguientes a ocurrir.</li>
+            </ul>
         </td>
     </tr>
     <tr>
