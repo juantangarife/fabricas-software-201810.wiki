@@ -255,6 +255,7 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
                     <li>Nombre que aparece en la tarjeta.</li>
                 </ul>
                 <li>El sistema validará la información y notificará al usuario si es válida o no la compra,</li>
+                <li>Si la compra fue exitosa, se debe reducir en una unidad el número de unidades disponibles del producto,</li>
                 <li>Se debe realizar el caso de uso de listar productos.</li>
             </ul>
         </td>
@@ -325,30 +326,47 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     </tr>
     <tr>
         <td><b>Autor</b></td>
-        <td></td>
+        <td>Santiago Cabrera</td>
     </tr>
     <tr>
         <td><b>Fecha</b></td>
-        <td></td>
+        <td>24/04/2018</td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
+            <p>El sistema debe permitir agregar un producto al listado de productos disponibles para la comunidad.</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
+            <p>Miembros de una comunidad</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Precondiciones</b></p>
+            <p>La comunidad debe estar establecida,</p>
+            <p>El usuario debe estar autenticado en el sistema,</p>
+            <p>El usuario debe haber acabado de hacer el caso de uso de listar productos.</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
+            <ul>
+                <li>El usuario hace click en el botón de agregar producto,</li>
+                <li>El usuario llena un formulario con la siguiente información:</li>
+                <ul>
+                    <li>Nombre del producto,</li>
+                    <li>Descripción,</li>
+                    <li>Unidades disponibles,</li>
+                    <li>Precio.</li>
+                </ul>
+                <li>El producto es agregado a la lista de productos,</li>
+                <li>Se hace el caso de uso de listar productos.</li>
+            </ul>
         </td>
     </tr>
     <tr>
