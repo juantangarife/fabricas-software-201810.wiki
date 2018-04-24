@@ -547,7 +547,7 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
-            <p>El sistema debe permitir ver lugares de interés</p>
+            <p>El sistema debe permitir ver lugares de interés desde cualquier vista de eventos</p>
         </td>
     </tr>
     <tr>
@@ -568,8 +568,9 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
             <p><b>Flujo normal</b></p>
             <ul>
                 <li>El usuario hace click en el botón/sección de eventos,</li>
-                <li>El usuario hace click en el botón/sección de foros,</li>
-                <li>El sistema debe mostrar en orden cronológico los foros siguientes a ocurrir.</li>
+                <li>El usuario hace click en el botón/sección de foros/encuentros/salidas,</li>
+                <li>El usuario hace click en el botón/sección de lugares de interés,</li>
+                <li>El sistema debe mostrar en orden de relevancia lugares de interés a visitar en la ciudad en la que se encuentra el usuario.</li>
             </ul>
         </td>
     </tr>
