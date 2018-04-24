@@ -226,22 +226,37 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
-            
+            <p>El usuario podrá comprar un producto del listado de productos disponibles para la comunidad.</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
+            <p>Miembros de una comunidad</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Precondiciones</b></p>
+            <p>La comunidad se encuentra establecida,</p>
+            <p>El usuario se encuentra autenticado en el sistema,</p>
+            <p>El usuario acabó de realizar el caso de uso de listar productos</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
+            <ul>
+                <li>El usuario hace click en el botón comprar de un producto,</li>
+                <li>El sistema despliega un formulario donde se le solicitará lo siguiente:</li>
+                <ul>
+                    <li>Número de tarjeta de crédito,</li>
+                    <li>Código de seguridad de la tarjeta,</li>
+                    <li>Nombre que aparece en la tarjeta.</li>
+                </ul>
+                <li>El sistema validará la información y notificará al usuario si es válida o no la compra,</li>
+                <li>Se debe realizar el caso de uso de listar productos.</li>
+            </ul>
         </td>
     </tr>
     <tr>
@@ -260,30 +275,38 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     </tr>
     <tr>
         <td><b>Autor</b></td>
-        <td></td>
+        <td>Santiago Cabrera</td>
     </tr>
     <tr>
         <td><b>Fecha</b></td>
-        <td></td>
+        <td>24/04/2018</td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Descripción</b></p>
+            <p>El sistema debe permitir listar productos disponibles para la comunidad para comprar.</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Actores</b></p>
+            <p>Miembros de una comunidad</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Precondiciones</b></p>
+            <p>La comunidad se encuentra establecida,</p>
+            <p>El usuario se encuentra autenticado.</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
+            <ul>
+                <li>El usuario hace click en el botón/sección de productos,</li>
+                <li>Se debe mostrar el listado de productos disponibles para la comunidad.</li>
+            </ul>
         </td>
     </tr>
     <tr>
