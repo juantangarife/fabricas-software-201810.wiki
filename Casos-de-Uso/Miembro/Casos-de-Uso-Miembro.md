@@ -32,15 +32,19 @@ Se identificaron los siguientes casos de uso para los miembros de las comunidade
     <tr>
         <td colspan="2">
             <p><b>Precondiciones</b></p>
-            <p>La comunidad se encuentra establecida y el usuario ya se autenticó en el sistema.</p>
+            <p>La comunidad se encuentra establecida,</p>
+            <p>El usuario se encuentra autenticado en el sistema,</p>
+            <p>El usuario acabó de seguir el flujo del caso de uso de listar miembros.</p>
         </td>
     </tr>
     <tr>
         <td colspan="2">
             <p><b>Flujo normal</b></p>
             <ul>
-                <li>El usuario entra en un campo de búsqueda un texto relacionado con el nombre de el/los usuarios que busca.</li>
-                <li>Se realiza el caso de estudio de listar miembros mostrando solo los miembros que se ajustan al query dado por el usuario.</li>
+                <li>El usuario hace click en el campo de texto de búsqueda al inicio del listado de miembros,</li>
+                <li>El usuario escribe un query dentro del campo de texto,</li>
+                <li>El usuario oprime enter o el ícono de lupa,</li>
+                <li>El sistema modifica la lista de miembros para que solo se encuentren los que coinciden con el query.</li>
             </ul>
         </td>
     </tr>
