@@ -13,6 +13,9 @@
 - [Miembro](Casos-de-Uso-Miembro)
 - [Tiendas Especializadas](Casos-de-Uso-Tiendas-especializadas)
 
+**Vistas**
+- [Funcional](Vista-Funcional)
+
 [Metodología de desarrollo](Metodología-de-desarrollo)
 
 [Calendario](Calendario)
