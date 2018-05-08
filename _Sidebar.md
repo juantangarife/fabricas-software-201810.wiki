@@ -14,7 +14,7 @@
 - [Tiendas Especializadas](Casos-de-Uso-Tiendas-especializadas)
 
 **Propuesta de arquitectura**
-- [Presentación](Propuesta-de-arquitectura)
+- [Presentación](archivos/Propuesta-de-arquitectura.pptx)
 
 [Metodología de desarrollo](Metodología-de-desarrollo)
 
