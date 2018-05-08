@@ -13,8 +13,8 @@
 - [Miembro](Casos-de-Uso-Miembro)
 - [Tiendas Especializadas](Casos-de-Uso-Tiendas-especializadas)
 
-**Vistas**
-- [Funcional](Vista-Funcional)
+**Propuesta de arquitectura**
+- [Presentación](Propuesta de arquitectura)
 
 [Metodología de desarrollo](Metodología-de-desarrollo)
 
