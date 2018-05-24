@@ -16,6 +16,8 @@
 **Propuesta de arquitectura**
 - [Presentación](archivos/Propuesta-de-arquitectura.pptx)
 
+- [Vistas de arquitectura](Vistas-de-Arquitectura)
+
 [Metodología de desarrollo](Metodología-de-desarrollo)
 
 [Calendario](Calendario)
